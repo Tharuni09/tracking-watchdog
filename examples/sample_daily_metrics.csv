@@ -1,0 +1,187 @@
+account,date,conversion_action,conversions,clicks,is_primary
+Demo Account A,2026-10-30,Lead Form Submit,7,200,true
+Demo Account A,2026-10-30,Phone Call,5,200,false
+Demo Account A,2026-10-31,Lead Form Submit,6,221,true
+Demo Account A,2026-10-31,Phone Call,2,221,false
+Demo Account A,2026-11-01,Lead Form Submit,6,214,true
+Demo Account A,2026-11-01,Phone Call,4,214,false
+Demo Account A,2026-11-02,Lead Form Submit,6,217,true
+Demo Account A,2026-11-02,Phone Call,3,217,false
+Demo Account A,2026-11-03,Lead Form Submit,6,182,true
+Demo Account A,2026-11-03,Phone Call,5,182,false
+Demo Account A,2026-11-04,Lead Form Submit,6,206,true
+Demo Account A,2026-11-04,Phone Call,3,206,false
+Demo Account A,2026-11-05,Lead Form Submit,10,185,true
+Demo Account A,2026-11-05,Phone Call,5,185,false
+Demo Account A,2026-11-06,Lead Form Submit,12,183,true
+Demo Account A,2026-11-06,Phone Call,2,183,false
+Demo Account A,2026-11-07,Lead Form Submit,11,194,true
+Demo Account A,2026-11-07,Phone Call,2,194,false
+Demo Account A,2026-11-08,Lead Form Submit,10,216,true
+Demo Account A,2026-11-08,Phone Call,5,216,false
+Demo Account A,2026-11-09,Lead Form Submit,7,183,true
+Demo Account A,2026-11-09,Phone Call,2,183,false
+Demo Account A,2026-11-10,Lead Form Submit,12,215,true
+Demo Account A,2026-11-10,Phone Call,3,215,false
+Demo Account A,2026-11-11,Lead Form Submit,9,198,true
+Demo Account A,2026-11-11,Phone Call,3,198,false
+Demo Account A,2026-11-12,Lead Form Submit,6,214,true
+Demo Account A,2026-11-12,Phone Call,4,214,false
+Demo Account A,2026-11-13,Lead Form Submit,12,215,true
+Demo Account A,2026-11-13,Phone Call,3,215,false
+Demo Account A,2026-11-14,Lead Form Submit,10,186,true
+Demo Account A,2026-11-14,Phone Call,3,186,false
+Demo Account A,2026-11-15,Lead Form Submit,6,203,true
+Demo Account A,2026-11-15,Phone Call,2,203,false
+Demo Account A,2026-11-16,Lead Form Submit,6,216,true
+Demo Account A,2026-11-16,Phone Call,3,216,false
+Demo Account A,2026-11-17,Lead Form Submit,11,211,true
+Demo Account A,2026-11-17,Phone Call,5,211,false
+Demo Account A,2026-11-18,Lead Form Submit,8,229,true
+Demo Account A,2026-11-18,Phone Call,5,229,false
+Demo Account A,2026-11-19,Lead Form Submit,9,217,true
+Demo Account A,2026-11-19,Phone Call,4,217,false
+Demo Account A,2026-11-20,Lead Form Submit,7,199,true
+Demo Account A,2026-11-20,Phone Call,3,199,false
+Demo Account A,2026-11-21,Lead Form Submit,12,224,true
+Demo Account A,2026-11-21,Phone Call,3,224,false
+Demo Account A,2026-11-22,Lead Form Submit,10,185,true
+Demo Account A,2026-11-22,Phone Call,4,185,false
+Demo Account A,2026-11-23,Lead Form Submit,9,213,true
+Demo Account A,2026-11-23,Phone Call,4,213,false
+Demo Account A,2026-11-24,Lead Form Submit,9,226,true
+Demo Account A,2026-11-24,Phone Call,4,226,false
+Demo Account A,2026-11-25,Lead Form Submit,6,218,true
+Demo Account A,2026-11-25,Phone Call,2,218,false
+Demo Account A,2026-11-26,Lead Form Submit,9,212,true
+Demo Account A,2026-11-26,Phone Call,3,212,false
+Demo Account A,2026-11-27,Lead Form Submit,8,228,true
+Demo Account A,2026-11-27,Phone Call,3,228,false
+Demo Account A,2026-11-28,Lead Form Submit,9,211,true
+Demo Account A,2026-11-28,Phone Call,2,211,false
+Demo Account A,2026-11-29,Lead Form Submit,6,222,true
+Demo Account A,2026-11-29,Phone Call,4,222,false
+Demo Account B,2026-10-30,Lead Form Submit,11,201,true
+Demo Account B,2026-10-30,Phone Call,4,201,false
+Demo Account B,2026-10-31,Lead Form Submit,9,218,true
+Demo Account B,2026-10-31,Phone Call,5,218,false
+Demo Account B,2026-11-01,Lead Form Submit,12,184,true
+Demo Account B,2026-11-01,Phone Call,2,184,false
+Demo Account B,2026-11-02,Lead Form Submit,9,197,true
+Demo Account B,2026-11-02,Phone Call,2,197,false
+Demo Account B,2026-11-03,Lead Form Submit,11,183,true
+Demo Account B,2026-11-03,Phone Call,4,183,false
+Demo Account B,2026-11-04,Lead Form Submit,10,221,true
+Demo Account B,2026-11-04,Phone Call,5,221,false
+Demo Account B,2026-11-05,Lead Form Submit,11,198,true
+Demo Account B,2026-11-05,Phone Call,5,198,false
+Demo Account B,2026-11-06,Lead Form Submit,8,222,true
+Demo Account B,2026-11-06,Phone Call,2,222,false
+Demo Account B,2026-11-07,Lead Form Submit,8,209,true
+Demo Account B,2026-11-07,Phone Call,3,209,false
+Demo Account B,2026-11-08,Lead Form Submit,6,219,true
+Demo Account B,2026-11-08,Phone Call,5,219,false
+Demo Account B,2026-11-09,Lead Form Submit,7,183,true
+Demo Account B,2026-11-09,Phone Call,4,183,false
+Demo Account B,2026-11-10,Lead Form Submit,11,188,true
+Demo Account B,2026-11-10,Phone Call,3,188,false
+Demo Account B,2026-11-11,Lead Form Submit,9,205,true
+Demo Account B,2026-11-11,Phone Call,5,205,false
+Demo Account B,2026-11-12,Lead Form Submit,7,185,true
+Demo Account B,2026-11-12,Phone Call,5,185,false
+Demo Account B,2026-11-13,Lead Form Submit,10,205,true
+Demo Account B,2026-11-13,Phone Call,4,205,false
+Demo Account B,2026-11-14,Lead Form Submit,12,188,true
+Demo Account B,2026-11-14,Phone Call,5,188,false
+Demo Account B,2026-11-15,Lead Form Submit,8,215,true
+Demo Account B,2026-11-15,Phone Call,5,215,false
+Demo Account B,2026-11-16,Lead Form Submit,11,202,true
+Demo Account B,2026-11-16,Phone Call,5,202,false
+Demo Account B,2026-11-17,Lead Form Submit,7,194,true
+Demo Account B,2026-11-17,Phone Call,2,194,false
+Demo Account B,2026-11-18,Lead Form Submit,7,191,true
+Demo Account B,2026-11-18,Phone Call,3,191,false
+Demo Account B,2026-11-19,Lead Form Submit,7,222,true
+Demo Account B,2026-11-19,Phone Call,2,222,false
+Demo Account B,2026-11-20,Lead Form Submit,12,211,true
+Demo Account B,2026-11-20,Phone Call,3,211,false
+Demo Account B,2026-11-21,Lead Form Submit,8,196,true
+Demo Account B,2026-11-21,Phone Call,2,196,false
+Demo Account B,2026-11-22,Lead Form Submit,9,189,true
+Demo Account B,2026-11-22,Phone Call,4,189,false
+Demo Account B,2026-11-23,Lead Form Submit,10,219,true
+Demo Account B,2026-11-23,Phone Call,4,219,false
+Demo Account B,2026-11-24,Lead Form Submit,11,188,true
+Demo Account B,2026-11-24,Phone Call,2,188,false
+Demo Account B,2026-11-25,Lead Form Submit,12,209,true
+Demo Account B,2026-11-25,Phone Call,5,209,false
+Demo Account B,2026-11-26,Lead Form Submit,9,205,true
+Demo Account B,2026-11-26,Phone Call,5,205,false
+Demo Account B,2026-11-27,Lead Form Submit,0,186,true
+Demo Account B,2026-11-27,Phone Call,5,186,false
+Demo Account B,2026-11-28,Lead Form Submit,0,183,true
+Demo Account B,2026-11-28,Phone Call,2,183,false
+Demo Account B,2026-11-29,Lead Form Submit,0,193,true
+Demo Account B,2026-11-29,Phone Call,3,193,false
+Demo Account C,2026-10-30,Lead Form Submit,8,187,true
+Demo Account C,2026-10-30,Phone Call,2,187,false
+Demo Account C,2026-10-31,Lead Form Submit,6,186,true
+Demo Account C,2026-10-31,Phone Call,3,186,false
+Demo Account C,2026-11-01,Lead Form Submit,6,214,true
+Demo Account C,2026-11-01,Phone Call,4,214,false
+Demo Account C,2026-11-02,Lead Form Submit,6,219,true
+Demo Account C,2026-11-02,Phone Call,2,219,false
+Demo Account C,2026-11-03,Lead Form Submit,10,193,true
+Demo Account C,2026-11-03,Phone Call,5,193,false
+Demo Account C,2026-11-04,Lead Form Submit,11,189,true
+Demo Account C,2026-11-04,Phone Call,4,189,false
+Demo Account C,2026-11-05,Lead Form Submit,10,202,true
+Demo Account C,2026-11-05,Phone Call,4,202,false
+Demo Account C,2026-11-06,Lead Form Submit,6,210,true
+Demo Account C,2026-11-06,Phone Call,2,210,false
+Demo Account C,2026-11-07,Lead Form Submit,9,211,true
+Demo Account C,2026-11-07,Phone Call,5,211,false
+Demo Account C,2026-11-08,Lead Form Submit,8,210,true
+Demo Account C,2026-11-08,Phone Call,2,210,false
+Demo Account C,2026-11-09,Lead Form Submit,6,189,true
+Demo Account C,2026-11-09,Phone Call,4,189,false
+Demo Account C,2026-11-10,Lead Form Submit,8,227,true
+Demo Account C,2026-11-10,Phone Call,5,227,false
+Demo Account C,2026-11-11,Lead Form Submit,7,224,true
+Demo Account C,2026-11-11,Phone Call,2,224,false
+Demo Account C,2026-11-12,Lead Form Submit,10,193,true
+Demo Account C,2026-11-12,Phone Call,4,193,false
+Demo Account C,2026-11-13,Lead Form Submit,11,189,true
+Demo Account C,2026-11-13,Phone Call,2,189,false
+Demo Account C,2026-11-14,Lead Form Submit,10,228,true
+Demo Account C,2026-11-14,Phone Call,4,228,false
+Demo Account C,2026-11-15,Lead Form Submit,12,221,true
+Demo Account C,2026-11-15,Phone Call,2,221,false
+Demo Account C,2026-11-16,Lead Form Submit,12,224,true
+Demo Account C,2026-11-16,Phone Call,4,224,false
+Demo Account C,2026-11-17,Lead Form Submit,8,213,true
+Demo Account C,2026-11-17,Phone Call,3,213,false
+Demo Account C,2026-11-18,Lead Form Submit,12,202,true
+Demo Account C,2026-11-18,Phone Call,3,202,false
+Demo Account C,2026-11-19,Lead Form Submit,10,214,true
+Demo Account C,2026-11-19,Phone Call,4,214,false
+Demo Account C,2026-11-20,Lead Form Submit,7,220,true
+Demo Account C,2026-11-20,Phone Call,3,220,false
+Demo Account C,2026-11-21,Lead Form Submit,12,195,true
+Demo Account C,2026-11-21,Phone Call,5,195,false
+Demo Account C,2026-11-22,Lead Form Submit,12,227,true
+Demo Account C,2026-11-22,Phone Call,3,227,false
+Demo Account C,2026-11-23,Lead Form Submit,10,192,true
+Demo Account C,2026-11-23,Phone Call,5,192,false
+Demo Account C,2026-11-24,Lead Form Submit,11,202,true
+Demo Account C,2026-11-24,Phone Call,2,202,false
+Demo Account C,2026-11-25,Lead Form Submit,12,181,true
+Demo Account C,2026-11-25,Phone Call,4,181,false
+Demo Account C,2026-11-26,Lead Form Submit,8,210,true
+Demo Account C,2026-11-26,Phone Call,3,210,false
+Demo Account C,2026-11-27,Lead Form Submit,10,224,true
+Demo Account C,2026-11-27,Phone Call,20,224,false
+Demo Account C,2026-11-28,Lead Form Submit,12,208,true
+Demo Account C,2026-11-28,Phone Call,20,208,false
+Demo Account C,2026-11-29,Lead Form Submit,6,203,true
+Demo Account C,2026-11-29,Phone Call,15,203,false
