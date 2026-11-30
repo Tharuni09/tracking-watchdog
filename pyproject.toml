@@ -7,7 +7,7 @@ name = "tracking-watchdog"
 version = "0.2.0"
 description = "Detect conversion tracking breaks in paid media accounts before they corrupt automated bidding."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Tharuni" }]
 
